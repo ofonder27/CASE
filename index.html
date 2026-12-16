@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d14"><title>CASE — College Athlete Stock Exchange</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar">
+ <a class="brand" href="#overview"><span class="brand-mark">C</span><span><b>CASE</b><small>COLLEGE ATHLETE STOCK EXCHANGE</small></span></a>
+ <div class="side-label">WORKSPACE</div>
+ <nav id="nav">
+  <button class="nav-item active" data-page="overview"><span>◫</span> Market overview</button>
+  <button class="nav-item" data-page="markets"><span>▤</span> Markets</button>
+  <button class="nav-item" data-page="discover"><span>⌕</span> Discover</button>
+  <button class="nav-item" data-page="portfolio"><span>▥</span> Portfolio</button>
+  <button class="nav-item" data-page="leaderboards"><span>≋</span> Leaderboards</button>
+  <button class="nav-item" data-page="news"><span>▧</span> Market news</button>
+ </nav>
+ <div class="side-bottom"><div class="market-status"><i></i><span>SIMULATION MODE</span></div><div class="side-note">A fictional market built around real SMUMN varsity rosters.</div><div class="side-foot">CASE v1.0.0 <span>•</span> DEC 2026</div></div>
+</aside>
+<main class="main">
+ <header class="topbar"><div class="crumb"><span>SMUMN EXCHANGE</span><b>/</b><strong id="pageCrumb">OVERVIEW</strong></div><div class="top-actions"><label class="searchbox"><span>⌕</span><input id="globalSearch" placeholder="Search athletes or tickers" autocomplete="off"><kbd>⌘ K</kbd></label><button class="icon-btn" id="watchShortcut" title="Watchlist">☆</button><button class="account-btn"><span class="avatar">C</span><span>SIM ACCOUNT</span><b>⌄</b></button></div></header>
+ <div id="content" class="content"></div>
+ <footer class="disclosure"><span>CASE IS A FICTIONAL SPORTS MARKET SIMULATION.</span> All prices, trading activity, ratings, and transactions are simulated. No real securities, NIL interests, or athlete ownership rights are offered. Athlete roster details are sourced from SMUMN Athletics.</footer>
+</main>
+</div>
+<div id="modalRoot"></div>
+<script src="app.js"></script>
+</body></html>
